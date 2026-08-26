@@ -44,7 +44,7 @@ enum class EmergencyLevel :unsigned int {
 	LEVEL4,
 	LEVEL5
 };
-enum ParameterType :unsigned int {
+enum class ParameterType :unsigned int {
 	INT = 0x01,
 	FLOAT = 0x02,
 	DOUBLE = 0x03,
@@ -95,12 +95,15 @@ class EnumTypeinfo{
 		}
 		//cmp is same?
 		inline bool operator==(any value1){
-			return typeid(value1) == typeid(typeID);
+			return typeid(value1) == typeID;
 		}
 		//cmp is different?
 		inline bool operator!=(any value1) {
-			return typeid(value1) != typeid(typeID);
+			return typeid(value1) != typeID;
 		}
+        inline void operator=(any setTypeExpample){
+			typeID = typeid(setTypeExample);
+			//operator = to a func
 		//return a hash(unsigned int/int/long long)
 		template<typename typeEnterName>
 		inline int operator* (const EnumTypeinfo& controlTypeSelf) {
@@ -109,7 +112,7 @@ class EnumTypeinfo{
 		inline int operator-  (const EnumTypeinfo& controlTypeSelf) {
 			
 		}
-		//Need : _get_index unsigned int (to find typeID)
+		//Need : _get_index unsigned int (to find typeID
 		inline type_index get(unsigned int _get_index){
 			int i = 0;
 			for (EnumTypeinfo selfGet : listType) {
@@ -120,7 +123,7 @@ class EnumTypeinfo{
 					}
 				failed:
 					if (i < listType.size()) {
-						//<DO NOT �ţģɣ�> set a err.
+						//<DO NOT £Å£Ä£É£Ô> set a err.
 						GlobalPackage.stuatscode = ErrCode::ERR_NOT_FOUND_TYPEID_INDEX;
 						return typeid(void);
 
