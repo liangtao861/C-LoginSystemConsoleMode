@@ -94,15 +94,18 @@ class EnumTypeinfo{
 			 
 		}
 		//cmp is same?
-		inline bool operator==(any value1){
+		inline bool operator==(any value1&){
 			return typeid(value1) == typeID;
 		}
 		//cmp is different?
-		inline bool operator!=(any value1) {
+		inline bool operator!=(any value1&) {
 			return typeid(value1) != typeID;
 		}
-        inline void operator=(any setTypeExpample){
-			typeID = typeid(setTypeExample);
+
+        template <typename _typename>
+        inline int set(){
+			typeID = typeid(_typename);
+			return true; //success
 			//operator = to a func
 		//return a hash(unsigned int/int/long long)
 		template<typename typeEnterName>
