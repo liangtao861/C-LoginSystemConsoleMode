@@ -1,0 +1,66 @@
+﻿  main.cpp
+d:\Documents\System\StateEnum.h(45,12): warning C4018: “<”: 有符号/无符号不匹配
+d:\Documents\System\StateEnum.h(39,1): warning C4102: “check”: 未引用的标签
+d:\Documents\System\StateEnum.h(44,1): warning C4102: “failed”: 未引用的标签
+d:\Documents\System\ModuleManager.h(27,10): error C3646: “moduleName”: 未知重写说明符
+d:\Documents\System\ModuleManager.h(27,20): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+d:\Documents\System\ModuleManager.h(32,52): error C2061: 语法错误: 标识符“string”
+d:\Documents\System\ModuleManager.h(44,11): error C3646: “mBuilder_moduleName”: 未知重写说明符
+d:\Documents\System\ModuleManager.h(44,30): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+d:\Documents\System\ModuleManager.h(53,61): error C2061: 语法错误: 标识符“string”
+d:\Documents\System\ModuleManager.h(34,59): error C2065: “_moduleName”: 未声明的标识符
+d:\Documents\System\ModuleManager.h(34,95): error C2065: “_minParameterTotalCount”: 未声明的标识符
+d:\Documents\System\ModuleManager.h(35,29): error C2065: “_maxParameterTotalCount”: 未声明的标识符
+d:\Documents\System\ModuleManager.h(35,62): error C2065: “_isDebug”: 未声明的标识符
+d:\Documents\System\ModuleManager.h(34,48): error C2614: “ModuleJmp”: 非法的成员初始化:“moduleName”不是基或成员
+d:\Documents\System\ModuleManager.h(37,54): error C2614: “ModuleJmp”: 非法的成员初始化:“moduleName”不是基或成员
+d:\Documents\System\ModuleManager.h(55,79): error C2065: “_moduleName”: 未声明的标识符
+d:\Documents\System\ModuleManager.h(55,59): error C2614: “ModuleJmp::BuilderModuleJmp”: 非法的成员初始化:“mBuilder_moduleName”不是基或成员
+d:\Documents\System\UserManager.h(3,9): error C3646: “Question”: 未知重写说明符
+d:\Documents\System\UserManager.h(3,17): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+d:\Documents\System\UserManager.h(4,9): error C3646: “CorrectAnswer”: 未知重写说明符
+d:\Documents\System\UserManager.h(4,22): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+d:\Documents\System\UserManager.h(63,10): error C3646: “passwdUser”: 未知重写说明符
+d:\Documents\System\UserManager.h(63,20): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+d:\Documents\System\UserManager.h(65,10): error C3646: “username”: 未知重写说明符
+d:\Documents\System\UserManager.h(65,18): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+d:\Documents\System\main.cpp(14,7): error C2059: 语法错误:“using namespace”
+d:\Documents\System\main.cpp(14,20): error C2238: 意外的标记位于“;”之前
+d:\Documents\System\UserManager.h(61): fatal error C1075: “{”: 未找到匹配令牌
+  ModuleManager.cpp
+d:\Documents\System\StateEnum.h(45,12): warning C4018: “<”: 有符号/无符号不匹配
+d:\Documents\System\StateEnum.h(39,1): warning C4102: “check”: 未引用的标签
+d:\Documents\System\StateEnum.h(44,1): warning C4102: “failed”: 未引用的标签
+d:\Documents\System\ModuleManager.cpp(60,35): error C2660: “ModuleJmp::SystemMake”: 函数不接受 0 个参数
+d:\Documents\System\ModuleManager.h(67,8): message : 参见“ModuleJmp::SystemMake”的声明
+d:\Documents\System\ModuleManager.cpp(78,1): fatal error C1016: #if[n]def 应输入标识符
+  UserUi.cpp
+d:\Documents\System\UserUi.cpp(34,11): error C2065: “USER_SELECT_LOGIN_USER”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(36,11): error C2065: “USER_SELECT_SIGNUP_USER”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(38,11): error C2065: “USER_SELECT_EXIT”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(46,3): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(48,7): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(48,24): error C2065: “USER_SELECT_EXIT”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(50,11): error C2653: “SystemcallCode”: 不是类或命名空间名称
+d:\Documents\System\UserUi.cpp(50,27): error C2065: “SYSTEM_EXIT_CALL”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(52,12): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(52,29): error C2065: “USER_SELECT_LOGIN_USER”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(55,11): error C2065: “LOGIN_PASS”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(57,12): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(57,29): error C2065: “USER_SELECT_SIGNUP_USER”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(63,11): error C2653: “SystemcallCode”: 不是类或命名空间名称
+d:\Documents\System\UserUi.cpp(63,27): error C2065: “SYSTEM_EXIT_CALL”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(63,47): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(63,69): error C2065: “LOGIN_PASS”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(63,83): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(64,3): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(66,7): error C2065: “RETURN_MODULE”: 未声明的标识符
+d:\Documents\System\UserUi.cpp(66,24): error C2653: “SystemcallCode”: 不是类或命名空间名称
+d:\Documents\System\UserUi.cpp(66,40): error C2065: “SYSTEM_EXIT_CALL”: 未声明的标识符
+  Global.cpp
+d:\Documents\System\StateEnum.h(45,12): warning C4018: “<”: 有符号/无符号不匹配
+d:\Documents\System\StateEnum.h(39,1): warning C4102: “check”: 未引用的标签
+d:\Documents\System\StateEnum.h(44,1): warning C4102: “failed”: 未引用的标签
+d:\Documents\System\Global.cpp(4,22): error C2365: “GlobalPackage”: 重定义；以前的定义是“数据变量”
+d:\Documents\System\Global.h(3): message : 参见“GlobalPackage”的声明
+  正在生成代码...
