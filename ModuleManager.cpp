@@ -47,8 +47,7 @@ ModuleJmp ModuleJmp::BuilderModuleJmp::Make(){
 		goto end;
 	}
 	goto success;
-	end:
-		; //goto Func's end and return error code. Reason: to check the param in law and boardcast errcode
+	 //goto Func's end and return error code. Reason: to check the param in law and boardcast errcode
 	success:
 		ModuleJmp NewModule;
 		NewModule.moduleConstNameCode = mBuilder_moduleConstNameCode;
@@ -58,8 +57,9 @@ ModuleJmp ModuleJmp::BuilderModuleJmp::Make(){
 		NewModule.parameterDefaultList = mBuilder_parameterDefaultList;
 		NewModule.moduleName = mBuilder_moduleName;
 		NewModule.ModuleJmp::SystemMake();
-	
-
+	    return 0;
+	end:
+        return -1; //return a error code ( in int type ).Becouse not need code there.
 	/*Build Func 
 	args:
 		SendModule _moduleConstNameCode -> moduleConstNameCode
@@ -88,7 +88,7 @@ template <typename checkType>
 void ModuleJmp::CheckType(any paramList){
 	;
 }
-void ModuleJmp::SystemMake(const ModuleJmp){
+void ModuleJmp::SystemMake(const ModuleJmp&){
 	;
 }
 
