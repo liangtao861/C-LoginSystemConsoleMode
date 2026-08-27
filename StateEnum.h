@@ -73,10 +73,11 @@ using std::any;
 using std::unordered_map;
 using std::vector;
 class EnumTypeinfo{
+    vector <EnumTypeinfo> listType;
 	private:
-		vector <EnumTypeinfo> listType;
 		type_index typeID;
 		unsigned int index;
+        bool isBased;
 		//template<typename _typename>
 		inline EnumTypeinfo()
 			:typeID(typeid(void)),index(ParameterType::NORMAL_TYPE) {}
@@ -93,13 +94,16 @@ class EnumTypeinfo{
 			return NewType;
 			 
 		}
+        inline void operator+(const EnumTypeinfo ControlTypeinfo&){
+			ControlTypeinfo.isBased = true;
+		}
 		//cmp is same?
 		inline bool operator==(any value1&){
-			return typeid(value1) == typeID;
+			return value1.type() == typeID;
 		}
 		//cmp is different?
 		inline bool operator!=(any value1&) {
-			return typeid(value1) != typeID;
+			return value1.type() != typeID;
 		}
 
         template <typename _typename>
@@ -107,15 +111,27 @@ class EnumTypeinfo{
 			typeID = typeid(_typename);
 			return true; //success
 			//operator = to a func
-		//return a hash(unsigned int/int/long long)
-		template<typename typeEnterName>
-		inline int operator* (const EnumTypeinfo& controlTypeSelf) {
-			;
 		}
-		inline int operator-  (const EnumTypeinfo& controlTypeSelf) {
-			
+		//return a hash(unsigned int/int/long long)
+		inline size_t operator* (const EnumTypeinfo controlTypeSelf&) {
+			struct HashTypeSelf{
+                size_t operator(const EnumTypeinfo hashSelf&) const noexcept {
+			        std::hash<int>{}(EnumTypeinfo.typeID)^std::hash<int>{}(EnumTypeinfo.index << 1);
+		        }
+		    }
+            size_t return_hash = HashTypeSelf{}(controlTypeSelf);
+            return return_hash;
+		}
+        //delete a type
+		inline int operator-  (const EnumTypeinfo controlTypeSelf&) {
+			if (!(isBased)) {
+				controlTypeSelf.~EnumTypeinfo();
+				return 0; //success flag
+			}
+			return -1; //failed flag
 		}
 		//Need : _get_index unsigned int (to find typeID
+        //<Todo>These code shit need to rebuild.
 		inline type_index get(unsigned int _get_index){
 			int i = 0;
 			for (EnumTypeinfo selfGet : listType) {
@@ -129,18 +145,13 @@ class EnumTypeinfo{
 						//<DO NOT £Å£Ä£É£Ô> set a err.
 						GlobalPackage.stuatscode = ErrCode::ERR_NOT_FOUND_TYPEID_INDEX;
 						return typeid(void);
-
-						goto exit;
 					}
 					goto pass;
 				success:
 					return selfGet.typeID;
-					goto exit;
 				pass:
 					;
 			}
-			exit:
-				; 
 		}
 
 };
